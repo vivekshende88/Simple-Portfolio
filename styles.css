@@ -1,0 +1,263 @@
+/* Font and base */
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  background: #f3f4f6; /* Tailwind's gray-100 */
+  color: #1f2937; /* Tailwind's gray-800 */
+}
+
+/* Additional custom styles can be added here if needed */
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  background: #f0f2f5;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Header and navigation */
+header {
+  background: #2e86de;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: white;
+  padding: 0.3rem 0.5rem;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 6px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background-color: #145da0;
+  color: #f0f2f5;
+}
+
+.resume-btn {
+  background-color: #f39c12;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+.resume-btn:hover {
+  background-color: #b67607;
+}
+
+/* Main sections */
+.section {
+  padding: 4rem 2rem 6rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  background: white;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+/* Home Section */
+.home-section .profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 4px solid #2e86de;
+}
+
+.home-section h1 {
+  margin: 0.3rem 0;
+  font-weight: 700;
+  font-size: 2.8rem;
+  color: #2e86de;
+}
+
+.home-section .bio {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* About Section */
+.about-section p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Projects Section */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 1.8rem;
+  margin-top: 1.5rem;
+}
+
+.project-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(46, 134, 222, 0.15);
+  padding: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+
+.project-card:hover,
+.project-card:focus {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(46, 134, 222, 0.25);
+}
+
+.project-card img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.project-card h3 {
+  margin: 0 0 0.4rem 0;
+  color: #2e86de;
+}
+
+.project-card p {
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Contact Section */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #2e86de;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  resize: vertical;
+  transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #2e86de;
+  outline: none;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.error-msg {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  height: 1rem;
+  margin-top: 0.25rem;
+}
+
+/* Submit Button */
+form button {
+  background: #2e86de;
+  color: white;
+  font-size: 1.1rem;
+  padding: 0.75rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background: #145da0;
+}
+
+/* Message feedback */
+#formMessage {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #27ae60;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 1rem;
+  padding: 1rem 0;
+  color: #999;
+  background: #f0f2f5;
+  border-top: 1px solid #ddd;
+}
+
+/* Responsive media queries */
+@media (max-width: 768px) {
+  header {
+    padding: 1rem;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+  }
+  .section {
+    padding: 3rem 1.5rem 5rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-section h1 {
+    font-size: 2rem;
+  }
+  .home-section .bio {
+    font-size: 1rem;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
